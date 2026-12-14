@@ -8,6 +8,7 @@
 
 <p align="center">
   <a href="https://ericfinland.github.io/flight-ai-model-/demo/"><b>Live demo</b></a> ·
+  <a href="https://huggingface.co/IonizedFinland/prewright"><b>Hugging Face</b></a> ·
   <a href="https://ericfinland.github.io/flight-ai-model-/guide/"><b>Documentation</b></a> ·
   <a href="https://ericfinland.github.io/flight-ai-model-/site/redacted.html"><b>The Redacted Library</b></a> ·
   <a href="https://ericfinland.github.io/flight-ai-model-/site/"><b>Showcase</b></a> ·
